@@ -43,7 +43,7 @@
 ## Listening 🎧
 <div align="center">
 
-![Alt text](https://spotify-recently-played-readme.vercel.app/api?user=nvphsm62lh4za1mrs0tii7ew3&unique={true|1|on|yes})
+![Spotify recently played](https://spotify-recently-played.jeffreyca.workers.dev/svg?user=nvphsm62lh4za1mrs0tii7ew3)
 
 </div>
 
