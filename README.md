@@ -1,25 +1,86 @@
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7F00FF,100:E100FF&height=180&section=header&text=Shaina%20Talisay&fontSize=42&fontColor=ffffff&fontAlignY=35" />
+
 <div align="center">
-<img  alt="Coding" width=400 src="https://steamuserimages-a.akamaihd.net/ugc/1631947648964785474/81CBA15178466DD47195A239232202E78987B714/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false" </img> </div>
 
-<h1 align="center">Hey there 👋, I'm Shai</h1>
-<br> 
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&width=600&lines=Full+Stack+Developer;Next.js+%C2%B7+Laravel+%C2%B7+Node.js;Blockchain+and+RAG+projects;Open+to+work" alt="Typing SVG" />
 
-[![](https://visitcount.itsvg.in/api?id=shaittoo&icon=2&color=8)](https://visitcount.itsvg.in)
+[![Portfolio](https://img.shields.io/badge/portfolio-7F00FF?style=for-the-badge&logo=vercel&logoColor=white)](https://shainatalisay.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/linkedin-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shainatalisay/)
+[![Email](https://img.shields.io/badge/email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:talisayshaina8@gmail.com)
+[![LeetCode](https://img.shields.io/badge/leetcode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://www.leetcode.com/shaito)
 
-- 🌱 I’m currently learning **Laravel** and **React Native**
+</div>
 
-- 📫 How to reach me **talisayshaina8@gmail.com**
+## 👋 About me
 
-- ⚡ Fun fact **I enjoy singing and being an athlete**
+- 💻 Full stack developer from General Santos City, Philippines. BS Computer Science, UP Visayas.
+- 🛠️ Most recently the developer for Bettar Appliance Master: Next.js site, SEO and analytics.
+- 🌱 Currently learning **Laravel** and **React Native**
+- 🤝 Open to software engineering roles
+- ⚡ Off the keyboard: singing and sports
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/shaina talisay" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="shaina talisay" height="30" width="40" /></a>
-<a href="https://fb.com/shaina talisay" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="shaina talisay" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/shaito" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="shaito" height="30" width="40" /></a>
-</p>
+## 🚀 Featured projects
 
-<h3 align="left">Stack I've shipped with:</h3>
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🗳️ [eCASVote](https://github.com/shaittoo/ecasvote)
+Blockchain-based election system for UPV CAS student council elections (BS CS thesis). Scans paper ballots with OpenCV, records votes on Hyperledger Fabric, and checks them against the off-chain database. Tested in a controlled mock-run election with 21 participants.
+
+**Role:** Project Manager, Full Stack Developer<br>
+**Stack:** Next.js · Express · Prisma · SQLite · FastAPI · OpenCV · Hyperledger Fabric · Docker
+
+</td>
+<td width="50%" valign="top">
+
+### 📖 [Manu: Manual RAG Chatbot](https://github.com/shaittoo/manual-rag-chatbot)
+Answers questions from product manuals. A classifier routes each question to the right manual, BGE-small embeddings in ChromaDB handle retrieval, a cross-encoder reranks, and a local LLM writes the answer.
+
+**Role:** Co-developer (retrieval and ML)<br>
+**Stack:** Python · ChromaDB · Hugging Face · Ollama
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🏛️ [OMS](https://github.com/shaittoo/OMS) · [Live](https://omsapp.vercel.app/)
+Organization management platform for UPV student orgs: auth and roles, org and member management, events and tasks.
+
+**Role:** Project Lead, Full Stack Developer<br>
+**Stack:** Next.js · React · TypeScript · Firebase · AWS S3 · Tailwind
+
+</td>
+<td width="50%" valign="top">
+
+### 🔎 [Trace](https://github.com/Mmanyman/ledip-hackathon) · [Live](https://trace-chi.vercel.app/)
+Management platform built at the Iloilo Province Startup Hackathon 2025. Judges used the live site during our pitch. I built the Firestore schema, auth and routing, frontend and backend.
+
+**Role:** Full Stack Developer (team of 5)<br>
+**Stack:** Firebase · OpenAI API
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🧰 [Service Tracker](https://github.com/shaittoo/service-tracker-laravel)
+Laravel CRUD app with a JSON API and Pest tests. My first Laravel project.
+
+**Stack:** Laravel · PHP · Pest
+
+</td>
+<td width="50%" valign="top">
+
+### ➕ More
+See everything on my [portfolio](https://shainatalisay.vercel.app/).
+
+</td>
+</tr>
+</table>
+
+## 🧑‍💻 Stack I've shipped with
 
 **Languages**
 
@@ -49,29 +110,32 @@
 
 ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Google Analytics](https://img.shields.io/badge/ga4-E37400?style=for-the-badge&logo=googleanalytics&logoColor=white) ![Search Console](https://img.shields.io/badge/search_console-458CF5?style=for-the-badge&logo=googlesearchconsole&logoColor=white)
 
-**Coursework**
+<details>
+<summary><b>Coursework</b></summary>
+<br>
 
 ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white)
 
-## GitHub Stats 📊:
-<div align=center gap= 20px>
-  
-![](https://github-readme-streak-stats.herokuapp.com/?user=shaittoo&theme=gotham&hide_border=true)<br>
-![](https://github-readme-stats.vercel.app/api?username=shaittoo&theme=gotham&hide_border=true&include_all_commits=false&count_private=false)
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=shaittoo&theme=gotham&hide_border=true&include_all_commits=false&count_private=false&layout=compact) 
+</details>
 
-
-</div>
+## 📊 Activity
 
 <div align="center">
-  
+
+![](https://github-readme-streak-stats.herokuapp.com/?user=shaittoo&theme=gotham&hide_border=true)
+
 ![Snake animation](https://raw.githubusercontent.com/shaittoo/shaittoo/output/github-contribution-grid-snake-dark.svg)
 
 </div>
 
-## Listening 🎧
+<details>
+<summary><b>🎧 What I'm listening to</b></summary>
+<br>
 <div align="center">
 
 ![Spotify recently played](https://spotify-recently-played.jeffreyca.workers.dev/svg?user=nvphsm62lh4za1mrs0tii7ew3)
 
 </div>
+</details>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7F00FF,100:E100FF&height=100&section=footer" />
