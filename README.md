@@ -1,10 +1,10 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7F00FF,100:E100FF&height=180&section=header&text=Shaina%20Talisay&fontSize=42&fontColor=ffffff&fontAlignY=35" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B6E4F,100:38EF7D&height=180&section=header&text=Shaina%20Talisay&fontSize=42&fontColor=ffffff&fontAlignY=35" />
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&width=600&lines=Full+Stack+Developer;Next.js+%C2%B7+Laravel+%C2%B7+Node.js;Blockchain+and+RAG+projects;Open+to+work" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=34D399&center=true&vCenter=true&width=600&lines=Full+Stack+Developer;Next.js+%C2%B7+Laravel+%C2%B7+Node.js;Blockchain+and+RAG+projects;Open+to+work" alt="Typing SVG" />
 
-[![Portfolio](https://img.shields.io/badge/portfolio-7F00FF?style=for-the-badge&logo=vercel&logoColor=white)](https://shainatalisay.vercel.app/)
+[![Portfolio](https://img.shields.io/badge/portfolio-16A34A?style=for-the-badge&logo=vercel&logoColor=white)](https://shainatalisay.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/linkedin-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shainatalisay/)
 [![Email](https://img.shields.io/badge/email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:talisayshaina8@gmail.com)
 [![LeetCode](https://img.shields.io/badge/leetcode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://www.leetcode.com/shaito)
@@ -13,7 +13,7 @@
 
 ## 👋 About me
 
-- 💻 Full stack developer from General Santos City, Philippines. BS Computer Science, UP Visayas.
+- 💻 Full stack developer from Iloilo City, Philippines. BS Computer Science, UP Visayas.
 - 🛠️ Most recently the developer for Bettar Appliance Master: Next.js site, SEO and analytics.
 - 🌱 Currently learning **Laravel** and **React Native**
 - 🤝 Open to software engineering roles
@@ -138,4 +138,4 @@ See everything on my [portfolio](https://shainatalisay.vercel.app/).
 </div>
 </details>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7F00FF,100:E100FF&height=100&section=footer" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B6E4F,100:38EF7D&height=100&section=footer" />
